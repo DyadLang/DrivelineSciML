@@ -61,6 +61,16 @@ The Bouc-Wen gain `A` is fixed at 1 by convention. Scaling `A` up and `α` down
 by the same factor leaves the behaviour identical, so fitting both at once has
 no unique answer.
 
+## Get this demo
+
+This demo is part of the [DyadDemos](https://github.com/DyadLang/DyadDemos) collection.
+Get it on its own with:
+
+```sh
+git clone https://github.com/DyadLang/DrivelineSciML.git
+cd DrivelineSciML
+```
+
 ## Layout
 
 | Path                                   | What                                                        |

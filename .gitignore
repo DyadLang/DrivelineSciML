@@ -14,3 +14,10 @@
 /assets/validation_tipin.png
 /assets/data/calibrated_params.csv
 /.dyadcache
+# Previously covered by the DyadDemos root .gitignore
+**/Manifest*.toml
+**/.dyadcache
+/docs/src/analyses/
+/docs/src/components/
+/docs/src/tests
+/docs/src/connectors
